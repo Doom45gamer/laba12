@@ -3,7 +3,6 @@
 marp: true
 # Выбираем тему (встроенные: default, gaia, uncover)
 theme: uncover
-# Включаем нумерацию слайдов
 paginate: true
 ---
 
